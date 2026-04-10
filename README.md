@@ -1,55 +1,77 @@
-# 🏦 Fintech Banking API
+# 🏦 Fintech Banking App
 
 > ⚠️ This project is currently under active development (Work in Progress).
 
 ---
 
 ## 📌 About
-This is a fintech backend application built with **NestJS**, focused on creating a secure and scalable banking system.
+This is a full-stack fintech application built with:
 
-The goal is to simulate real-world financial operations such as account management, transactions, and authentication.
+- **Flutter** (Mobile Frontend)
+- **NestJS** (Backend API)
+
+The goal is to build a secure and scalable banking system that handles user accounts, transactions, and financial operations.
 
 ---
 
-## 🛠 Tech Stack
+## 🏗 Architecture
+
+Frontend (Mobile App):
+- Flutter (Dart)
+
+Backend (API Server):
 - NestJS (Node.js)
 - TypeScript
 - REST API
+
+Database:
 - PostgreSQL (planned)
-- JWT Authentication (planned)
 
 ---
 
 ## 🚧 Status
 🟡 Work in Progress (WIP)
 
-This project is actively being developed. Core features and architecture are still evolving.
+The project is currently in early development. Core features and system architecture are being implemented.
 
 ---
 
 ## 📅 Planned Features
-- [ ] User Authentication (JWT)
-- [ ] Account Creation
-- [ ] Balance Management
-- [ ] Money Transfer
-- [ ] Transaction History
-- [ ] Role-based Access (Admin/User)
-- [ ] Security & Validation
+
+### 🔐 Authentication
+- [ ] User signup & login (JWT)
+- [ ] Secure password hashing
+
+### 👤 User & Account
+- [ ] Create bank account
+- [ ] View account details
+- [ ] Balance management
+
+### 💸 Transactions
+- [ ] Send money
+- [ ] Receive money
+- [ ] Transaction history
+
+### 🛡 Security
+- [ ] Input validation
+- [ ] Error handling
+- [ ] Role-based access
 
 ---
 
 ## 🧠 Learning Goals
 This project is part of my journey to:
-- Master backend development with NestJS
-- Understand real-world fintech systems
-- Build scalable and secure APIs
+- Build real-world full-stack applications
+- Master NestJS backend development
+- Connect Flutter apps to custom APIs
+- Understand fintech system design
 
 ---
 
 ## ⚠️ Disclaimer
-This is a learning project and not intended for real financial transactions.
+This is a learning project and not intended for real financial use.
 
 ---
 
 ## 📫 Contact
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/Delis2001
